@@ -3,7 +3,10 @@
 
 Writes a single funny one-line code comment (max 200 characters) to
 /output/entry.txt. Pure standard library, deterministic: the same line
-every run.
+every run, so the output is byte-identical across runs.
+
+The joke: every developer has shipped code they do not fully understand
+and decided, wisely, never to touch it again.
 """
 
 import os

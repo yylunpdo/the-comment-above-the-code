@@ -16,7 +16,8 @@ developer has written (or thought) at 3 AM.
 ## How it works
 
 `main.py` (pure Python standard library, deterministic) writes that one
-line — 1–200 characters, single line, UTF-8 — to `/output/entry.txt`.
+line — 74 characters, single line, UTF-8 — to `/output/entry.txt`.
+Running it twice produces byte-identical output.
 
 ```sh
 python3 main.py
